@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=520&lines=Building+Bots%2C+High-Performance+APIs+%26+Infra;Go+%7C+Node.js+%7C+Python+%7C+Linux+%7C+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Web+%26+Backend+Developer+from+Indonesia;Building+Automation+Bots+%26+Scalable+APIs;Self-Hosted+Infra+%E2%80%A2+Cloud+%26+Proxy;azrial.me" alt="Typing SVG" />
 </p>
 
 <p align="center">
