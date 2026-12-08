@@ -7,13 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-18181B?style=for-the-badge&logo=go" />
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs" />
-  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux" />
-  <img src="https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker" />
-  <img src="https://img.shields.io/badge/Nginx-18181B?style=for-the-badge&logo=nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-18181B?style=for-the-badge&logo=cloudflare" />
+  <img src="https://skillicons.dev/icons?i=go,nodejs,python,linux,docker,nginx,cloudflare&theme=dark" />
 </p>
 
 <br/>
@@ -29,22 +23,13 @@
 <br/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sbmid&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbmid&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sbmid&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sbmid&theme=github-compact&hide_border=true&area=true" width="100%" />
 </p>
 
 ---
 
 <p align="center">
-  <a href="https://t.me/sbmshop"><img src="https://img.shields.io/badge/Telegram-@sbmshop-18181B?style=for-the-badge&logo=telegram" /></a>
-  <a href="https://instagram.com/sbmtopup.id"><img src="https://img.shields.io/badge/Instagram-@sbmtopup.id-18181B?style=for-the-badge&logo=instagram" /></a>
-  <a href="https://instagram.com/sbm"><img src="https://img.shields.io/badge/Instagram-@sbm-18181B?style=for-the-badge&logo=instagram" /></a>
+  <a href="https://t.me/sbmshop"><b>Telegram (@sbmshop)</b></a> •
+  <a href="https://instagram.com/sbmtopup.id"><b>Instagram (@sbmtopup.id)</b></a> •
+  <a href="https://instagram.com/sbm"><b>Instagram (@sbm)</b></a>
 </p>
