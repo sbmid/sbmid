@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,nodejs,python,linux,docker,nginx,cloudflare&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=go,nodejs,ts,js,nextjs,react,tailwind,python,fastapi,sqlite,postgres,redis,linux,ubuntu,docker,nginx,cloudflare,git,github,vscode&perline=10&theme=dark" />
 </p>
 
 <br/>
