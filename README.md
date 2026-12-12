@@ -10,6 +10,10 @@
   <img src="https://skillicons.dev/icons?i=go,nodejs,ts,js,nextjs,react,tailwind,python,fastapi,sqlite,postgres,redis,linux,ubuntu,docker,nginx,cloudflare,git,github,vscode&perline=10&theme=dark" />
 </p>
 
+# Azrial Galih Prasetyo
+
+Web & Backend Developer from Indonesia (`sbmid`). Building automation bots, scalable APIs, and digital tools using Go, Node.js, TypeScript, and Python.
+
 <br/>
 
 <p align="center">
@@ -29,6 +33,8 @@
 ---
 
 <p align="center">
+  <a href="https://azrial.me"><b>Website (azrial.me)</b></a> •
+  <a href="https://www.linkedin.com/in/azrialgalihprasetyo"><b>LinkedIn</b></a> •
   <a href="https://t.me/sbmshop"><b>Telegram (@sbmshop)</b></a> •
   <a href="https://instagram.com/sbmtopup.id"><b>Instagram (@sbmtopup.id)</b></a> •
   <a href="https://instagram.com/sbm"><b>Instagram (@sbm)</b></a>
